@@ -1,0 +1,18 @@
+# Ingeniería Cotidiana Ecuador · Modelos isométricos
+
+Galería de modelos isométricos interactivos que acompañan los videos del canal de YouTube **Ingeniería Cotidiana Ecuador**.
+
+**Ver la galería:** https://andrestenempaguay.github.io/ingenieria-cotidiana/
+
+## Modelos
+
+| # | Modelo | Enlace |
+|---|--------|--------|
+| 01 | Refrigerador en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/refrigerador/ |
+
+## Cómo agregar un modelo nuevo
+
+1. Crea una carpeta con un nombre corto, por ejemplo `lavadora/`.
+2. Guarda dentro el HTML autocontenido del modelo con el nombre `index.html`.
+3. Agrega una captura en `assets/` y una tarjeta nueva en el `index.html` de la raíz.
+4. Haz commit en `main`. GitHub Pages publica el cambio en uno o dos minutos.
