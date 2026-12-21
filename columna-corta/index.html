@@ -32,8 +32,8 @@ header p{margin:0;max-width:64ch;color:var(--mute)}
 #tip p{margin:0;color:var(--mute)}
 #hint{position:absolute;left:max(3vw,16px);bottom:14px;font-size:13px;color:var(--mute);pointer-events:none}
 #views{position:absolute;right:16px;bottom:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-#hud{position:absolute;left:16px;top:12px;display:flex;gap:10px;pointer-events:none}
-#hud canvas{width:150px;height:150px}
+#hud{position:absolute;left:16px;top:12px;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+#hud canvas{width:180px;height:48px}
 aside{background:var(--panel);border-left:1px solid var(--rule);overflow-y:auto;padding:22px 22px 28px}
 aside h2{font:500 21px/1.2 Newsreader,Georgia,serif;margin:22px 0 10px}
 aside h2:first-child{margin-top:0}
@@ -71,7 +71,7 @@ body.rec #recx{display:block}#recx:hover{opacity:1}
 .app{display:block;height:auto}.main{height:auto}
 #stage{flex:none;height:66vh;min-height:440px}
 aside{border-left:0;border-top:1px solid var(--rule)}
-.lb i{display:none}#hud{gap:6px}#hud canvas{width:84px;height:84px}.lb{font-size:12px;padding:4px 8px}
+.lb i{display:none}#hud{gap:6px}#hud canvas{width:150px;height:40px}.lb{font-size:12px;padding:4px 8px}
 }
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
 
@@ -90,7 +90,7 @@ aside{border-left:0;border-top:1px solid var(--rule)}
 </header>
 <div id="stage">
 <div id="labels"></div>
-<div id="hud"><canvas id="g-k" width="300" height="300" aria-label="Rigidez de la columna"></canvas><canvas id="g-v" width="300" height="300" aria-label="Cortante frente a la capacidad"></canvas><canvas id="g-d" width="300" height="300" aria-label="Daño"></canvas></div>
+<div id="hud"><canvas id="g-k" width="360" height="96" aria-label="Rigidez de la columna"></canvas><canvas id="g-v" width="360" height="96" aria-label="Cortante frente a la capacidad"></canvas><canvas id="g-d" width="360" height="96" aria-label="Daño"></canvas></div>
 <div id="tip" role="status"></div>
 <div id="hint">Arrastra para girar · rueda o pellizco para acercar · toca una pieza</div>
 <div id="views" role="group" aria-label="Vista">
@@ -1625,7 +1625,7 @@ function buildFrame(THREE) {
         const shortZ = confine() > .5 && y > HW;
         const endZone = y < 6 || y > H - 6 || shortZ;
         let want;
-        const step = st.dense > .5 ? (shortZ ? .5 : endZone ? 1 : 2) : 2;
+        const step = st.dense > .5 && endZone ? 1 : 2; // 10 cm confinado, 20 cm fuera
         want = Math.abs((y - 1) / step - Math.round((y - 1) / step)) < .01 && y >= 1 ? 1 : 0;
         s.vis = want;
         s.g.visible = !!want;
@@ -1654,6 +1654,7 @@ function buildFrame(THREE) {
     mortar.scale.y = Math.max(.001, sm(0, 1, st.wall)); mortar.position.y = HW * mortar.scale.y / 2; mortar.visible = st.wall > .02;
     sill.visible = wallDone > .5; win.visible = wallDone > .5 && st.winVis > .5;
     joints.forEach(j => { j.visible = st.joint > .02; j.scale.x = Math.max(.01, st.joint); });
+    sill.scale.x = 1 - .9 / (wallX1 - wallX0) * clamp(st.joint, 0, 1);
     /* ---- translucidez para ver por dentro ---- */
     const ins = st.inside;
     for (const col of columns) {
@@ -1873,17 +1874,17 @@ $('views').addEventListener('click', e => { const b = e.target.closest('button')
 G.st.arrowsTarget = 1; G.st.heatTarget = 1; S.wallTarget = 1;
 $('mag').dispatchEvent(new Event('input'));
 
-/* ---------- Medidores (estilo barómetro, igual que los videos) ---------- */
-function gauge(cv, val, min, max, major, label, unit, band, bandCol = 'rgba(255,90,60,.55)', needle = '#ff8a3d') {
-  const g = cv.getContext('2d'), w = cv.width, r = w / 2 - 10; g.clearRect(0, 0, w, w); g.save(); g.translate(w / 2, w / 2);
-  g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fillStyle = 'rgba(10,13,18,.92)'; g.fill(); g.lineWidth = 6; g.strokeStyle = '#4a9cff'; g.stroke();
-  const a0 = Math.PI * .75, a1 = Math.PI * 2.25, ang = v => a0 + (a1 - a0) * (v - min) / (max - min);
-  if (band) { g.lineWidth = 10; g.strokeStyle = bandCol; g.beginPath(); g.arc(0, 0, r - 22, ang(band[0]), ang(band[1])); g.stroke(); }
-  for (let v = min; v <= max + 1e-6; v += major) { const a = ang(v); g.strokeStyle = '#e8ecf0'; g.lineWidth = 4; g.beginPath(); g.moveTo(Math.cos(a) * (r - 36), Math.sin(a) * (r - 36)); g.lineTo(Math.cos(a) * (r - 18), Math.sin(a) * (r - 18)); g.stroke(); }
-  g.fillStyle = '#9aa6b4'; g.font = '500 26px "Instrument Sans", Arial'; g.textAlign = 'center'; g.fillText(label, 0, -r * .3);
-  const a = ang(clamp(val, min, max)); g.strokeStyle = needle; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(a) * (r - 34), Math.sin(a) * (r - 34)); g.stroke();
-  g.fillStyle = '#e8ecf0'; g.beginPath(); g.arc(0, 0, 11, 0, TAU); g.fill();
-  g.fillStyle = '#fff'; g.font = '700 34px "Instrument Sans", Arial'; g.fillText(unit, 0, r * .55); g.restore();
+/* ---------- Barras del panel (rigidez, cortante, daño) ---------- */
+function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function meter(cv, val, max, label, txt, limit, hot) {
+  const g = cv.getContext('2d'), W = cv.width, H = cv.height; g.clearRect(0, 0, W, H);
+  rr(g, 2, 2, W - 4, H - 4, 14); g.fillStyle = 'rgba(10,13,18,.88)'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#4a9cff'; g.stroke();
+  g.font = '500 24px "Instrument Sans", Arial'; g.fillStyle = '#9aa6b4'; g.textAlign = 'left'; g.fillText(label, 18, 36);
+  g.font = '700 28px "Instrument Sans", Arial'; g.fillStyle = hot ? '#ff5a52' : '#fff'; g.textAlign = 'right'; g.fillText(txt, W - 18, 37);
+  const x0 = 18, bw = W - 36, y = 56, h = 24;
+  rr(g, x0, y, bw, h, 8); g.fillStyle = 'rgba(255,255,255,.1)'; g.fill();
+  const w = bw * clamp(val / max, 0, 1); if (w > 1) { rr(g, x0, y, w, h, Math.min(8, w / 2)); g.fillStyle = hot ? '#ff4a3a' : '#ff9b3d'; g.fill(); }
+  if (limit) { const xl = x0 + bw * limit / max; g.strokeStyle = '#fff'; g.lineWidth = 3; g.setLineDash([6, 5]); g.beginPath(); g.moveTo(xl, y - 6); g.lineTo(xl, y + h + 6); g.stroke(); g.setLineDash([]); }
 }
 
 /* ---------- Tamaño ---------- */
@@ -1990,17 +1991,17 @@ function step(dt) {
 }
 function hud() {
   const st = G.st, cf = G.confine();
-  gauge($('g-k'), ST.k, 1, 8, 1, 'Rigidez', '×' + ST.k.toFixed(1).replace('.', ','), [6, 8], 'rgba(255,90,60,.5)');
+  meter($('g-k'), ST.k, 8, 'Rigidez', '×' + ST.k.toFixed(1).replace('.', ','), 0, ST.k > 4);
   const v = Math.round(ST.V * 100 * (st.quake > .05 ? 1 : 0));
-  gauge($('g-v'), v, 0, 200, 25, 'Cortante', v + ' %', [100, 200], 'rgba(255,74,58,.6)', v > 100 ? '#ff4a3a' : '#ff8a3d');
+  meter($('g-v'), v, 200, 'Cortante / capacidad', v + ' %', 100, v > 100);
   const dmg = Math.round(Math.max(S.crack[1] * 50 + S.fail[1] * 50, S.crack[0] * 50 + S.fail[0] * 50));
-  gauge($('g-d'), dmg, 0, 100, 20, 'Daño', dmg + ' %', [50, 100], 'rgba(255,74,58,.55)', dmg > 50 ? '#ff4a3a' : '#3ddc84');
+  meter($('g-d'), dmg, 100, 'Daño', dmg + ' %', 0, dmg > 50);
   $('r-k').textContent = '×' + ST.k.toFixed(1).replace('.', ',');
   $('r-L').textContent = (lerp(2.7, 2.7 - D.HW / 10, cf)).toFixed(2).replace('.', ',') + ' m';
   $('r-v').textContent = v + ' %';
   $('r-cap').textContent = S.dense ? 'Alta (NEC)' : 'Normal';
   $('r-d').textContent = dmg + ' %';
-  $('r-s').textContent = S.dense ? '4 db (≈5 cm)' : '20 cm';
+  $('r-s').textContent = S.dense ? 'Juntos (NEC)' : '20 cm';
   $('status').textContent = S.fail[1] > .3 ? 'Falla por corte: el hormigón se abrió en X, los estribos se abrieron y las varillas se pandearon. La losa baja.'
     : S.crack[1] > .2 ? 'Grieta diagonal en X: el cortante superó lo que aguanta el hormigón en el tramo corto.'
     : S.quakeT >= 0 ? (cf > .5 ? 'La pared sostiene la parte de abajo: toda la deformación se concentra en el tramo corto.' : 'La columna se dobla en toda su altura y reparte el esfuerzo.')
