@@ -13,6 +13,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 03 | Freidora de aire en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/freidora/ |
 | 04 | Columna corta en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/columna-corta/ |
 | 05 | Losa oxidada en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/losa-oxidada/ |
+| 06 | Sifón del baño en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/sifon-bano/ |
 
 ## Cómo agregar un modelo nuevo
 
