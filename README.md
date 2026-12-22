@@ -12,6 +12,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 02 | Generador eléctrico en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/generador/ |
 | 03 | Freidora de aire en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/freidora/ |
 | 04 | Columna corta en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/columna-corta/ |
+| 05 | Losa oxidada en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/losa-oxidada/ |
 
 ## Cómo agregar un modelo nuevo
 
