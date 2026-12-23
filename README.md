@@ -17,6 +17,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 07 | Piso blando en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/piso-blando/ |
 | 08 | Varillas de espera en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/varillas-terraza/ |
 | 09 | Luces de Navidad y extensión sobrecargada | https://andrestenempaguay.github.io/ingenieria-cotidiana/luces-navidad/ |
+| 10 | Bache en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/bache/ |
 
 ## Cómo agregar un modelo nuevo
 
