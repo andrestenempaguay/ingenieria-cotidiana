@@ -19,6 +19,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 09 | Luces de Navidad y extensión sobrecargada | https://andrestenempaguay.github.io/ingenieria-cotidiana/luces-navidad/ |
 | 10 | Bache en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/bache/ |
 | 11 | Ladera en corte isométrico | https://andrestenempaguay.github.io/ingenieria-cotidiana/ladera/ |
+| 12 | Aluvión: del desprendimiento al abanico | https://andrestenempaguay.github.io/ingenieria-cotidiana/aluvion/ |
 
 ## Cómo agregar un modelo nuevo
 
