@@ -23,6 +23,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 13 | Dos casas, un terremoto: daño en vigas o en columnas | https://andrestenempaguay.github.io/ingenieria-cotidiana/antisismica/ |
 | 14 | El segundo piso y la zapata: asentamientos y grietas | https://andrestenempaguay.github.io/ingenieria-cotidiana/segundo-piso/ |
 | 15 | El tanque elevado: altura, presión y conexiones | https://andrestenempaguay.github.io/ingenieria-cotidiana/tanque-elevado/ |
+| 16 | Las cuatro grietas de tu pared: cuáles son de acabado y cuáles no | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-pared/ |
 
 ## Cómo agregar un modelo nuevo
 
