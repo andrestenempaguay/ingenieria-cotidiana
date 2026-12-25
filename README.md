@@ -30,6 +30,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 20 | Los estribos de la columna: el gancho sísmico, la separación y los cierres | https://andrestenempaguay.github.io/ingenieria-cotidiana/estribos/ |
 | 21 | El golpe de ariete: el cierre rápido, la onda en el tubo y el amortiguador | https://andrestenempaguay.github.io/ingenieria-cotidiana/golpe-ariete/ |
 | 22 | La junta de un puente: el movimiento, las partes en corte y el agua que se filtra | https://andrestenempaguay.github.io/ingenieria-cotidiana/juntas-puente/ |
+| 23 | Las grietas del primer día: el secado, el asentamiento sobre las varillas y cómo salvar la losa fresca | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-losa/ |
 
 ## Cómo agregar un modelo nuevo
 
