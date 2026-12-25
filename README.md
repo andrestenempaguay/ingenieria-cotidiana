@@ -32,6 +32,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 22 | La junta de un puente: el movimiento, las partes en corte y el agua que se filtra | https://andrestenempaguay.github.io/ingenieria-cotidiana/juntas-puente/ |
 | 23 | Las grietas del primer día: el secado, el asentamiento sobre las varillas y cómo salvar la losa fresca | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-losa/ |
 | 24 | Tu columna nació mal: las tres señales de falla, cómo se funde bien y qué esconde el enlucido | https://andrestenempaguay.github.io/ingenieria-cotidiana/columna-fallas/ |
+| 25 | Lee la grieta de tu viga: flexión, cortante y torsión, los estribos que cosen la grieta y un juego para reconocerlas | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-viga/ |
 
 ## Cómo agregar un modelo nuevo
 
