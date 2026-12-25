@@ -25,6 +25,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 15 | El tanque elevado: altura, presión y conexiones | https://andrestenempaguay.github.io/ingenieria-cotidiana/tanque-elevado/ |
 | 16 | Las cuatro grietas de tu pared: cuáles son de acabado y cuáles no | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-pared/ |
 | 17 | La humedad que sube por la pared: por qué pintarla no la cura | https://andrestenempaguay.github.io/ingenieria-cotidiana/humedad-pared/ |
+| 18 | Reforzar la zapata con la casa encima: el atajo que no carga y los seis pasos | https://andrestenempaguay.github.io/ingenieria-cotidiana/refuerzo-zapata/ |
 
 ## Cómo agregar un modelo nuevo
 
