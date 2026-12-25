@@ -31,6 +31,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 21 | El golpe de ariete: el cierre rápido, la onda en el tubo y el amortiguador | https://andrestenempaguay.github.io/ingenieria-cotidiana/golpe-ariete/ |
 | 22 | La junta de un puente: el movimiento, las partes en corte y el agua que se filtra | https://andrestenempaguay.github.io/ingenieria-cotidiana/juntas-puente/ |
 | 23 | Las grietas del primer día: el secado, el asentamiento sobre las varillas y cómo salvar la losa fresca | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-losa/ |
+| 24 | Tu columna nació mal: las tres señales de falla, cómo se funde bien y qué esconde el enlucido | https://andrestenempaguay.github.io/ingenieria-cotidiana/columna-fallas/ |
 
 ## Cómo agregar un modelo nuevo
 
