@@ -26,6 +26,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 16 | Las cuatro grietas de tu pared: cuáles son de acabado y cuáles no | https://andrestenempaguay.github.io/ingenieria-cotidiana/grietas-pared/ |
 | 17 | La humedad que sube por la pared: por qué pintarla no la cura | https://andrestenempaguay.github.io/ingenieria-cotidiana/humedad-pared/ |
 | 18 | Reforzar la zapata con la casa encima: el atajo que no carga y los seis pasos | https://andrestenempaguay.github.io/ingenieria-cotidiana/refuerzo-zapata/ |
+| 19 | La viga y el tubo: qué pasa con la carga cuando se rompe una viga para pasar una tubería | https://andrestenempaguay.github.io/ingenieria-cotidiana/viga-tubo/ |
 | 20 | Los estribos de la columna: el gancho sísmico, la separación y los cierres | https://andrestenempaguay.github.io/ingenieria-cotidiana/estribos/ |
 
 ## Cómo agregar un modelo nuevo
