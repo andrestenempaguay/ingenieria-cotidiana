@@ -29,6 +29,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 19 | La viga y el tubo: qué pasa con la carga cuando se rompe una viga para pasar una tubería | https://andrestenempaguay.github.io/ingenieria-cotidiana/viga-tubo/ |
 | 20 | Los estribos de la columna: el gancho sísmico, la separación y los cierres | https://andrestenempaguay.github.io/ingenieria-cotidiana/estribos/ |
 | 21 | El golpe de ariete: el cierre rápido, la onda en el tubo y el amortiguador | https://andrestenempaguay.github.io/ingenieria-cotidiana/golpe-ariete/ |
+| 22 | La junta de un puente: el movimiento, las partes en corte y el agua que se filtra | https://andrestenempaguay.github.io/ingenieria-cotidiana/juntas-puente/ |
 
 ## Cómo agregar un modelo nuevo
 
