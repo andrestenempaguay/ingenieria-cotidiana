@@ -36,6 +36,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 26 | Lo que le falta a tu losa: pisa el acero antes de fundir, quita los negativos, el volado sin acero, la losa delgada y los puntales antes de tiempo | https://andrestenempaguay.github.io/ingenieria-cotidiana/losa-acero/ |
 | 27 | La casa que se inclina: suelo parejo o relleno, tubería rota, excavación junto a la zapata, plomada, canica y un muro de contención que se vuelca si le falta base o drenaje | https://andrestenempaguay.github.io/ingenieria-cotidiana/casa-inclinada/ |
 | 28 | Reforzar la casa, no la pieza: eliges qué columnas encamisar, sueltas el sismo y ves cómo se reparte la fuerza, si la casa gira y qué pasa si la camisa termina bajo la losa | https://andrestenempaguay.github.io/ingenieria-cotidiana/refuerzo-casa/ |
+| 29 | El tubo dentro de la columna: rayos X del armado, la salida que corta estribos, el corte con medidas para ver cuánta sección ocupa el tubo y la solución por fuera con ducto falso | https://andrestenempaguay.github.io/ingenieria-cotidiana/tubo-columna/ |
 
 ## Cómo agregar un modelo nuevo
 
