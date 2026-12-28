@@ -39,6 +39,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 29 | El tubo dentro de la columna: rayos X del armado, la salida que corta estribos, el corte con medidas para ver cuánta sección ocupa el tubo y la solución por fuera con ducto falso | https://andrestenempaguay.github.io/ingenieria-cotidiana/tubo-columna/ |
 | 30 | La pared y los chicotes: cuatro formas de unir la pared a la columna, un sismo de prueba, las medidas de la norma y la varilla que se sale del mortero débil | https://andrestenempaguay.github.io/ingenieria-cotidiana/pared-chicotes/ |
 | 31 | Hormigón nuevo sobre viejo: eliges cómo queda la cara del viejo y el agua, fundes encima y un sismo de prueba muestra si la unión se traba, se desliza o se desprende con la lechada | https://andrestenempaguay.github.io/ingenieria-cotidiana/hormigon-nuevo-viejo/ |
+| 32 | Agua de más en la mezcla: cambias el agua por saco de cemento, comparas la resistencia de los cilindros y pruebas el aditivo plastificante, la espera al sol y el vibrador | https://andrestenempaguay.github.io/ingenieria-cotidiana/agua-mezcla/ |
 
 ## Cómo agregar un modelo nuevo
 
