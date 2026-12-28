@@ -37,6 +37,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 27 | La casa que se inclina: suelo parejo o relleno, tubería rota, excavación junto a la zapata, plomada, canica y un muro de contención que se vuelca si le falta base o drenaje | https://andrestenempaguay.github.io/ingenieria-cotidiana/casa-inclinada/ |
 | 28 | Reforzar la casa, no la pieza: eliges qué columnas encamisar, sueltas el sismo y ves cómo se reparte la fuerza, si la casa gira y qué pasa si la camisa termina bajo la losa | https://andrestenempaguay.github.io/ingenieria-cotidiana/refuerzo-casa/ |
 | 29 | El tubo dentro de la columna: rayos X del armado, la salida que corta estribos, el corte con medidas para ver cuánta sección ocupa el tubo y la solución por fuera con ducto falso | https://andrestenempaguay.github.io/ingenieria-cotidiana/tubo-columna/ |
+| 30 | La pared y los chicotes: cuatro formas de unir la pared a la columna, un sismo de prueba, las medidas de la norma y la varilla que se sale del mortero débil | https://andrestenempaguay.github.io/ingenieria-cotidiana/pared-chicotes/ |
 
 ## Cómo agregar un modelo nuevo
 
