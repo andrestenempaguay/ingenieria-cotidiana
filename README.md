@@ -42,6 +42,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 32 | Agua de más en la mezcla: cambias el agua por saco de cemento, comparas la resistencia de los cilindros y pruebas el aditivo plastificante, la espera al sol y el vibrador | https://andrestenempaguay.github.io/ingenieria-cotidiana/agua-mezcla/ |
 | 33 | Hormigón a media losa: eliges dónde parar entre los dos apoyos, si el borde queda con tope vertical o en rampa, si las varillas cruzan y si los puntales se quedan | https://andrestenempaguay.github.io/ingenieria-cotidiana/losa-media-fundida/ |
 | 34 | Empalme de varillas: repartes los traslapes de una columna, eliges su altura, su largo y los estribos, y ves si pasan del 50 %, caen en un extremo o no caben en el piso | https://andrestenempaguay.github.io/ingenieria-cotidiana/empalme-varillas/ |
+| 35 | Pared picada para un tubo: eliges si la pared carga, de qué está hecha, la ranura y el tubo, y ves si pasa de un quinto del espesor, de la mitad de la altura o si el tubo no cabe | https://andrestenempaguay.github.io/ingenieria-cotidiana/pared-picada/ |
 
 ## Cómo agregar un modelo nuevo
 
