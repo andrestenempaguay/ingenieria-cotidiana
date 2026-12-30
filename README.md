@@ -45,6 +45,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 35 | Pared picada para un tubo: eliges si la pared carga, de qué está hecha, la ranura y el tubo, y ves si pasa de un quinto del espesor, de la mitad de la altura o si el tubo no cabe | https://andrestenempaguay.github.io/ingenieria-cotidiana/pared-picada/ |
 | 36 | Cilindros de prueba del hormigón: eliges la resistencia pedida, cómo salió la mezcla y dónde pasaron su primer día los cilindros, los rompes en la prensa y ves si cumple el promedio de tres pruebas | https://andrestenempaguay.github.io/ingenieria-cotidiana/cilindros-prueba/ |
 | 37 | Varilla corrida en una columna: eliges cuánto se corrió y cómo la arreglan, ves qué le hacen los golpes, si el desvío cumple 1 en 6 y cómo se evita con una plantilla | https://andrestenempaguay.github.io/ingenieria-cotidiana/varilla-chueca/ |
+| 38 | Zapata sobre tierra suelta: eliges cuánta tierra suelta quedó y qué se hace con ella, ves cuánto baja la zapata, cómo se agrieta la casa y por qué el replantillo no lo arregla | https://andrestenempaguay.github.io/ingenieria-cotidiana/zapata-tierra-suelta/ |
 
 ## Cómo agregar un modelo nuevo
 
