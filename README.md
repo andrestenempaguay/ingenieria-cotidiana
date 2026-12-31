@@ -47,6 +47,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 37 | Varilla corrida en una columna: eliges cuánto se corrió y cómo la arreglan, ves qué le hacen los golpes, si el desvío cumple 1 en 6 y cómo se evita con una plantilla | https://andrestenempaguay.github.io/ingenieria-cotidiana/varilla-chueca/ |
 | 38 | Zapata sobre tierra suelta: eliges cuánta tierra suelta quedó y qué se hace con ella, ves cuánto baja la zapata, cómo se agrieta la casa y por qué el replantillo no lo arregla | https://andrestenempaguay.github.io/ingenieria-cotidiana/zapata-tierra-suelta/ |
 | 39 | El nudo de viga y columna: eliges cuántos estribos lleva y si la viga termina ahí, lo fundes, lo pruebas en un sismo y ves si cumple la separación y qué pasó en un ensayo con y sin estribos | https://andrestenempaguay.github.io/ingenieria-cotidiana/nudo-viga-columna/ |
+| 40 | Excavar junto al vecino: eliges a qué profundidad y distancia está la zapata vecina y cuánto cavas, ves si cortas la línea de 45 grados, qué pasa si llueve sin sostener y cómo se cava por tramos | https://andrestenempaguay.github.io/ingenieria-cotidiana/excavar-junto-vecino/ |
 
 ## Cómo agregar un modelo nuevo
 
