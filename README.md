@@ -46,6 +46,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 36 | Cilindros de prueba del hormigón: eliges la resistencia pedida, cómo salió la mezcla y dónde pasaron su primer día los cilindros, los rompes en la prensa y ves si cumple el promedio de tres pruebas | https://andrestenempaguay.github.io/ingenieria-cotidiana/cilindros-prueba/ |
 | 37 | Varilla corrida en una columna: eliges cuánto se corrió y cómo la arreglan, ves qué le hacen los golpes, si el desvío cumple 1 en 6 y cómo se evita con una plantilla | https://andrestenempaguay.github.io/ingenieria-cotidiana/varilla-chueca/ |
 | 38 | Zapata sobre tierra suelta: eliges cuánta tierra suelta quedó y qué se hace con ella, ves cuánto baja la zapata, cómo se agrieta la casa y por qué el replantillo no lo arregla | https://andrestenempaguay.github.io/ingenieria-cotidiana/zapata-tierra-suelta/ |
+| 39 | El nudo de viga y columna: eliges cuántos estribos lleva y si la viga termina ahí, lo fundes, lo pruebas en un sismo y ves si cumple la separación y qué pasó en un ensayo con y sin estribos | https://andrestenempaguay.github.io/ingenieria-cotidiana/nudo-viga-columna/ |
 
 ## Cómo agregar un modelo nuevo
 
