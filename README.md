@@ -49,6 +49,7 @@ Galería de modelos isométricos interactivos que acompañan los videos del cana
 | 39 | El nudo de viga y columna: eliges cuántos estribos lleva y si la viga termina ahí, lo fundes, lo pruebas en un sismo y ves si cumple la separación y qué pasó en un ensayo con y sin estribos | https://andrestenempaguay.github.io/ingenieria-cotidiana/nudo-viga-columna/ |
 | 40 | Excavar junto al vecino: eliges a qué profundidad y distancia está la zapata vecina y cuánto cavas, ves si cortas la línea de 45 grados, qué pasa si llueve sin sostener y cómo se cava por tramos | https://andrestenempaguay.github.io/ingenieria-cotidiana/excavar-junto-vecino/ |
 | 41 | Columna sobre viga: eliges dónde nace la columna, qué hay debajo y si la viga es calculada o improvisada, ves cuánto más se dobla, qué columnas reciben el peso, qué pasa en un sismo y en un volado | https://andrestenempaguay.github.io/ingenieria-cotidiana/columna-sobre-viga/ |
+| 42 | Zapatas sin cadenas: eliges si hay cadenas en una o en dos direcciones y si su acero está anclado, haces que tiemble, ves qué zapatas se separan y el lado mínimo según la distancia entre columnas | https://andrestenempaguay.github.io/ingenieria-cotidiana/zapatas-sin-cadenas/ |
 
 ## Cómo agregar un modelo nuevo
 
